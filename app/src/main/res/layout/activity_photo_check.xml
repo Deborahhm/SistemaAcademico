@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="32dp"
+    android:gravity="center"
+    android:background="@color/navy_blue">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Verificação de Identidade"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:textColor="@color/strong_yellow"
+        android:layout_marginBottom="24dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Tire uma foto para liberar o acesso"
+        android:textColor="@color/white"
+        android:layout_marginBottom="24dp"/>
+
+    <androidx.cardview.widget.CardView
+        android:layout_width="250dp"
+        android:layout_height="250dp"
+        app:cardCornerRadius="125dp"
+        app:cardBackgroundColor="#1AFFFFFF"
+        android:layout_marginBottom="32dp">
+
+        <ImageView
+            android:id="@+id/photoPreview"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:scaleType="centerCrop"
+            android:src="@drawable/ic_diploma"
+            android:contentDescription="@string/desc"
+            app:tint="@color/strong_yellow"/>
+    </androidx.cardview.widget.CardView>
+
+    <Button
+        android:id="@+id/btnTakePhoto"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:text="Tirar Foto"
+        android:textColor="@color/navy_blue"
+        android:backgroundTint="@color/strong_yellow"
+        android:layout_marginBottom="16dp"
+        app:cornerRadius="8dp"/>
+
+    <Button
+        android:id="@+id/btnConfirm"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:text="Confirmar Acesso"
+        android:enabled="false"
+        style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+        android:textColor="@color/strong_yellow"
+        app:strokeColor="@color/strong_yellow"
+        app:cornerRadius="8dp"/>
+
+</LinearLayout>

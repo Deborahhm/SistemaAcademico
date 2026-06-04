@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "468309615749",
+    "project_id": "moveis-c3ec7",
+    "storage_bucket": "moveis-c3ec7.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:468309615749:android:97adf916a1c479c85275ec",
+        "android_client_info": {
+          "package_name": "com.example.escola"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA-aqFXW0A00ggxGIHY3XhHXqsIslgRWXs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Universidade App</string>
+    <string name="desc">Fotografia para validacao do estudante</string>
+    <string name="desc1">Imagem de um chapeu de graduando</string>
+    <!-- SUBSTITUA O VALOR ABAIXO PELO CLIENT_ID DO SEU GOOGLE-SERVICES.JSON -->
+    <string name="default_web_client_id">468309615749-5hg1ujohirff5ur5krok6dr2acn989j8.apps.googleusercontent.com</string>
+</resources>
